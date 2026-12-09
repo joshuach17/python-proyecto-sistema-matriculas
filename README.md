@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sistema de Gestión de Matrículas — Portal Universitario
+# Sistema de Gestión de Matrículas | Portal Universitario
 
 **Plataforma web integral de administración académica, matrícula en línea, becas, pagos y notificaciones automatizadas.**
 
@@ -124,4 +124,4 @@ SMTP_FROM_NAME = "Universidad CENFOTEC - Portal de Matrículas"
 ## Autor
 
 **Joshua Chacón** — [@joshuach17](https://github.com/joshuach17)  
-Estudiante del programa Técnico en Análisis de Datos — **Universidad CENFOTEC**
+Estudiante del programa Técnico en Análisis de Datos | **Universidad CENFOTEC**
